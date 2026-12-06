@@ -1,4 +1,4 @@
-Lenovo ThinkCentre M920 Tiny Unlock All Hidden Menus with Resizable BAR - BIOS
+Lenovo ThinkCentre M920q Tiny Unlock All Hidden Menus with Resizable BAR - BIOS
 
 Flash using NeoProgrammer with CH341A
 
